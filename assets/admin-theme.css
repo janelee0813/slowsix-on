@@ -92,3 +92,13 @@ body.admin-app{background:#f3f6fa;color:var(--text)}
 
 .admin-app .entry-panel[data-kind=withdrawal]{border-top-color:#ce8291}
 .entry-kind-switch #entry-withdrawal[aria-pressed=true]{background:#fceef1;color:#a13c56;border-color:#e6b6c2}
+
+/* Inbox bookings stay compact until their summary is opened. */
+.admin-app .admin-booking-row{border-top:1px solid var(--line)}
+.admin-app .admin-booking-summary{display:flex;align-items:center;gap:10px;padding:14px 0;cursor:pointer;list-style:none;font-size:13px;line-height:1.5}
+.admin-app .admin-booking-summary::-webkit-details-marker{display:none}
+.admin-app .admin-booking-summary::before{content:'▸';flex:none;color:var(--muted)}
+.admin-app .admin-booking-row[open]>.admin-booking-summary::before{content:'▾'}
+.admin-app .admin-booking-label{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.admin-app .admin-booking-summary:focus-visible{outline:2px solid #245da7;outline-offset:3px;border-radius:5px}
+.admin-app .admin-booking-row>.booking-card{border-top:0;padding-top:0}
