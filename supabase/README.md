@@ -148,20 +148,10 @@ Apply `202609170001_membership_spaces.sql`, then deploy `admin-api` and the fron
 
 Set Edge Function secret `GONGJIPSA_CALENDAR_ID` to the customer Google Calendar ID. P maps only to Gongjipsa 3호점, D only to 1호점. 2호점 is ignored; ON still uses the existing SpaceCloud feed. Gongjipsa exports all-day dates with title time ranges; convert those times in Asia/Seoul, including overnight bookings. Cancelled/transparent events are excluded. Selected-space parse/fetch failures return errors and block new requests; they never imply availability. Names are masked on the server. No original URL/title/description/customer contact data reaches members. Cache lasts 30 seconds, the visible member calendar refreshes every three minutes, and new requests bypass the cache. Upstream publication may be delayed, so this is not atomic cross-platform booking or write-back.
 
-## 공개 스케줄 (2026-10-12)
+## 홈페이지 공개 스케줄
 
-홈페이지의 공개 스케줄 화면은 2026-11-10에 제거했다. 기존 `/#schedule` 링크는 홈을 연다.
-`202610120001_public_schedule.sql`을 적용하고 `admin-api`를 배포해야 한다.
-두 작업은 2026-10-12 운영 프로젝트에 적용했다.
-
-공개 API는 기존 `/api/admin` 주소에서 `public_calendar`, `space`, `from`, `to`를 받는다.
-서버 전용 `ss_public_schedule(jsonb)`는 최대 32일의 예약·이용 불가 시간과 호점만 반환한다.
-회원 이름·연락처·결제금액·요청사항·예약번호는 조회하지 않는다.
-공개 요청에도 IP 제한을 적용하며, 데이터베이스 함수는 service_role만 호출할 수 있다.
-외부 일정은 멤버십과 같은 읽기·이름 마스킹 로직을 사용한다.
-ON은 스페이스클라우드, P는 공집사 3호점, D는 공집사 1호점이며 2호점은 제외한다.
-외부 일정 조회에 실패하면 API가 오류를 반환한다.
-
+`/#schedule`은 슬로우식스ON (2호점)의 스페이스클라우드 예약만 표시한다.
+Vercel의 `GET /api/schedule?month=YYYY-MM`가 운영 환경의 비밀 변수 `SPACECLOUD_ICAL_UID`로 ON점 일정을 직접 조회하고, 한국 시간 기준으로 해당 월과 겹치는 일정과 가린 이름만 반환한다. 공개 스케줄에 Supabase 설정은 필요하지 않다.
 
 ## 정산 재시작 및 관리자 화면 개편 (2026-10-15)
 
