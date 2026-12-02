@@ -219,7 +219,7 @@
 <section class="home-section home-section-tint"><div class="home-wrap">
  <div class="mb-8 home-section-heading"><p class="home-eyebrow">02 / ENJOY YOUR TIME</p><h2>더 즐겁게 이용하는 방법</h2><p>지금 필요한 메뉴로 바로 이동하세요.</p></div>
  <div class="home-grid">
-  <button class="neon-card home-shortcut" onclick="showPage('boardgame-select')"><span class="home-icon" aria-hidden="true">♧</span><h3>보드게임 목록 <span>↗</span></h3><p>오늘은 어떤 게임을 해볼까요?<br>공간별 보유 게임을 확인해보세요.</p><span class="home-link-label">ON · D · P</span></button>
+  <button class="neon-card home-shortcut" onclick="showPage('boardgame-select')"><span class="home-icon" aria-hidden="true">♧</span><h3>보드게임 목록 <span>↗</span></h3><p>오늘은 어떤 게임을 해볼까요?<br>공간별 보유 게임을 확인해보세요.</p><span class="home-link-label">D · ON · P</span></button>
   <button class="neon-card home-shortcut" onclick="showPage('fortune')"><span class="home-icon" aria-hidden="true">+1h</span><h3>1시간 무료연장 <span>↗</span></h3><p>포토후기 남기고 조금 더 여유롭게.<br>참여 방법과 조건을 확인하세요.</p><span class="home-link-label">슬로우식스ON 한정</span></button>
  </div>
 </div></section>
@@ -6425,14 +6425,17 @@ Oh my Blue Moon</div>
     </p>
 
     <div class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3 animate-fade-up" style="animation-delay:220ms">
-      <button onclick="bgGoBranch('on')" class="rounded-xl border border-border bg-surface/60 px-5 py-7 text-center transition-all hover:border-neon-purple/60 hover:bg-surface">
-        <div class="text-lg font-bold text-foreground">슬로우식스ON</div>
-      </button>
       <button onclick="bgGoBranch('d')" class="rounded-xl border border-border bg-surface/60 px-5 py-7 text-center transition-all hover:border-neon-purple/60 hover:bg-surface">
         <div class="text-lg font-bold text-foreground">슬로우식스D</div>
+        <div class="mt-1 text-sm text-muted-foreground">1호점</div>
+      </button>
+      <button onclick="bgGoBranch('on')" class="rounded-xl border border-border bg-surface/60 px-5 py-7 text-center transition-all hover:border-neon-purple/60 hover:bg-surface">
+        <div class="text-lg font-bold text-foreground">슬로우식스ON</div>
+        <div class="mt-1 text-sm text-muted-foreground">2호점</div>
       </button>
       <button onclick="bgGoBranch('p')" class="rounded-xl border border-border bg-surface/60 px-5 py-7 text-center transition-all hover:border-neon-purple/60 hover:bg-surface">
         <div class="text-lg font-bold text-foreground">슬로우식스P</div>
+        <div class="mt-1 text-sm text-muted-foreground">3호점</div>
       </button>
     </div>
   </div>
