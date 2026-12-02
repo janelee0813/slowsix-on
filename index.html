@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23b566ff'/><stop offset='50%25' stop-color='%23ff5fb0'/><stop offset='100%25' stop-color='%235ec8ff'/></linearGradient></defs><rect width='32' height='32' rx='7' ry='7' fill='url(%23g)'/></svg>"/>
 <title>슬로우식스 · 함께하는 공간</title>
-<meta name="description" content="좋은 사람들과, 편하게 머무는 시간. 슬로우식스 ON·D·P 공간 예약과 이용 안내, 보드게임 목록, 멤버십 혜택을 확인하세요." />
+<meta name="description" content="좋은 사람들과, 편하게 머무는 시간. 슬로우식스 ON·D·P 공간 예약과 이용 안내, 보드게임 목록을 확인하세요." />
 <meta property="og:title" content="슬로우식스 · 함께하는 공간"/>
-<meta property="og:description" content="좋은 사람들과, 편하게 머무는 시간. 슬로우식스 ON·D·P 공간 예약과 이용 안내, 보드게임 목록, 멤버십 혜택을 확인하세요."/>
+<meta property="og:description" content="좋은 사람들과, 편하게 머무는 시간. 슬로우식스 ON·D·P 공간 예약과 이용 안내, 보드게임 목록을 확인하세요."/>
 <meta property="og:url" content="https://slowsixon.com"/>
 <meta property="og:type" content="website"/>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" />
@@ -154,7 +154,9 @@
       <button onclick="showPage('holdemevent')" id="btn-holdemevent" class="rounded-full border border-border px-3.5 py-1.5 text-[12px] sm:text-[12.5px] font-medium text-muted-foreground transition-all hover:border-neon-purple/50 hover:text-neon-purple text-center sm:whitespace-nowrap sm:flex-shrink-0">미니홀덤대회</button>
       -->
       <button onclick="showPage('schedule')" id="btn-schedule" class="rounded-full border border-border px-3.5 py-1.5 text-[12px] font-medium text-muted-foreground transition-all hover:border-neon-purple/50 hover:text-neon-purple text-center sm:whitespace-nowrap sm:flex-shrink-0">스케줄</button>
+      <!-- 멤버십 메뉴 숨김
       <button onclick="showPage('membership')" id="btn-membership" class="rounded-full border border-border px-3.5 py-1.5 text-[12px] font-medium text-muted-foreground transition-all hover:border-neon-purple/50 hover:text-neon-purple text-center sm:whitespace-nowrap sm:flex-shrink-0">멤버십</button>
+      -->
       <!-- 임시 버튼 숨김 (재사용 시 아래 주석 해제, 페이지·URL은 그대로 유지)
       <button onclick="showPage('temp')" id="btn-temp" class="rounded-full border border-border px-3.5 py-1.5 text-[12px] sm:text-[12.5px] font-medium text-muted-foreground transition-all hover:border-neon-purple/50 hover:text-neon-purple text-center sm:whitespace-nowrap sm:flex-shrink-0">임시</button>
       -->
@@ -201,7 +203,7 @@
   <div class="mb-6 inline-flex home-eyebrow"><span class="home-dot"></span> SLOWSIX · A PLACE TOGETHER</div>
   <h1>좋은 사람들과,<br><span class="text-gradient-neon">편하게 머무는 시간.</span></h1>
   <p class="mt-5 home-intro">보드게임 한 판부터 함께하는 모임까지.<br>슬로우식스에서 즐거운 시간을 만들어보세요.</p>
-  <div class="mt-10 home-actions"><button class="home-primary" onclick="document.getElementById('home-spaces').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})">공간 선택·예약하기 <span aria-hidden="true">↗</span></button><a class="home-secondary" href="membership.html">멤버십 로그인 <span aria-hidden="true">→</span></a></div>
+  <div class="mt-10 home-actions"><button class="home-primary" onclick="document.getElementById('home-spaces').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})">공간 선택·예약하기 <span aria-hidden="true">↗</span></button></div>
   <div class="home-hero-bottom"><span>PLAY. TALK. STAY.</span><span>함께할 공간을 만나보세요 <span aria-hidden="true">↓</span></span></div>
  </div>
 </section>
@@ -221,6 +223,7 @@
   <button class="neon-card home-shortcut" onclick="showPage('fortune')"><span class="home-icon" aria-hidden="true">+1h</span><h3>1시간 무료연장 <span>↗</span></h3><p>포토후기 남기고 조금 더 여유롭게.<br>참여 방법과 조건을 확인하세요.</p><span class="home-link-label">슬로우식스ON 한정</span></button>
  </div>
 </div></section>
+<!-- 멤버십 혜택 및 로그인 안내 숨김
 <section class="home-section home-membership"><div class="home-wrap">
  <div class="mb-8 home-section-heading"><p class="home-eyebrow">03 / MEMBERSHIP</p><h2>다시 만나서 <span class="text-gradient-neon">반가워요.</span></h2><p>슬로우식스를 많이 찾아주시는 분들을 위한 초대 멤버십</p></div>
  <div class="home-tier-grid">
@@ -229,6 +232,7 @@
  </div>
  <div class="home-member-bottom"><div><p>슬로우식스ON 예약에 적용됩니다.</p><p>초대 후 가입·승인된 회원만 이용할 수 있으며,<br>로그인한 계정의 등급에 따라 혜택이 적용됩니다.</p></div><a href="membership.html" class="home-primary">멤버십 로그인 <span aria-hidden="true">→</span></a></div>
 </div></section>
+-->
 </main>
 
 <div id="page-slowsix" class="hidden">
